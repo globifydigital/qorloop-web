@@ -39,7 +39,7 @@ export function HeroBackground() {
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 1.6, ease: EASE }}
         style={{ y: waveY }}
-        className="absolute top-[44px] left-1/2 h-[1269px] w-[max(1666px,116%)] -translate-x-1/2"
+        className="absolute top-0 left-1/2 h-[1313px] w-[max(1666px,116%)] -translate-x-1/2"
       >
         {/* slow drift of the light waves (CSS, runs on the GPU) */}
         <div className="animate-drift absolute inset-0">
