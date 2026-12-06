@@ -1,5 +1,5 @@
 import { Providers } from "@/components/Providers";
-import { AnnouncementBar, Navbar } from "@/components/Navbar";
+import { Navbar } from "@/components/Navbar";
 import { HeroWaves } from "@/components/HeroWaves";
 import { Footer } from "@/components/Sections";
 import { getDictionary } from "@/i18n";
@@ -26,7 +26,6 @@ export default async function About({ params }: Props) {
             </div>
           </div>
 
-          <AnnouncementBar />
           <Navbar onHome={false} />
 
           <section className="relative mx-auto max-w-[1340px] px-4 pt-16 pb-24 text-center lg:pt-24 lg:pb-32">

@@ -37,8 +37,6 @@ export const ar: Dict = {
     menu: "القائمة",
     openMenu: "فتح القائمة",
     closeMenu: "إغلاق القائمة",
-    announcement: "المرحلة الأولى متاحة الآن لشركائنا الأوائل في قطر.",
-    walkthrough: "احجز جولة تعريفية",
   },
 
   bookDemo: "احجز عرضًا توضيحيًا",

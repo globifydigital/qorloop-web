@@ -19,23 +19,6 @@ function switchTo(l: Locale) {
   window.location.assign(localePath(l, stripLocale(pathname)) + hash);
 }
 
-export function AnnouncementBar() {
-  const { t, lp } = useI18n();
-  return (
-    <div className="relative z-30 flex min-h-11 items-center justify-center border border-white bg-teal-deep px-4 py-2 text-center text-sm">
-      <p>
-        <span className="text-white">{t.nav.announcement}</span>{" "}
-        <a
-          href={lp("/contact")}
-          className="font-semibold text-mint-soft underline-offset-4 transition-colors hover:text-mint hover:underline"
-        >
-          {t.nav.walkthrough}
-        </a>
-      </p>
-    </div>
-  );
-}
-
 function Logo({ onHome }: { onHome: boolean }) {
   const { t, lp } = useI18n();
   // Figma crops the 3:1 logo PNG inside a 200×55 frame (img 121% tall, -8.19% top).

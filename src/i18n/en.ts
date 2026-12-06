@@ -34,8 +34,6 @@ export const en = {
     menu: "Menu",
     openMenu: "Open menu",
     closeMenu: "Close menu",
-    announcement: "Phase 1 is live for early partners in Qatar.",
-    walkthrough: "Book a walkthrough",
   },
 
   bookDemo: "Book a demo",

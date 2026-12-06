@@ -1,5 +1,5 @@
 import { Providers } from "@/components/Providers";
-import { AnnouncementBar, Navbar } from "@/components/Navbar";
+import { Navbar } from "@/components/Navbar";
 import { HeroWaves } from "@/components/HeroWaves";
 import { ContactDetails, ContactHeading } from "@/components/ContactIntro";
 import { ContactForm } from "@/components/ContactForm";
@@ -23,7 +23,6 @@ export default function Contact() {
             </div>
           </div>
 
-          <AnnouncementBar />
           <Navbar onHome={false} />
 
           {/* phones: heading, form, details. Desktop: heading and details on the left, form on the right */}

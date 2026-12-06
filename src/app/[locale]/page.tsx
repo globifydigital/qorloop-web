@@ -1,5 +1,5 @@
 import { Providers } from "@/components/Providers";
-import { AnnouncementBar, Navbar } from "@/components/Navbar";
+import { Navbar } from "@/components/Navbar";
 import { Hero, HeroBackground } from "@/components/Hero";
 import { MarketplaceStrip } from "@/components/Marketplaces";
 import {
@@ -29,7 +29,6 @@ export default async function Home({ params }: Props) {
       <StructuredData locale={locale} />
       <main className="relative overflow-x-clip">
         <HeroBackground />
-        <AnnouncementBar />
         <Navbar />
         <Hero variant="flow" />
         {/* the marketplaces we connect to, big enough to read at a glance */}
